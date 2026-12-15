@@ -1,4 +1,4 @@
-
+//simple multiplication c programme
 #include <stdio.h>
 
 int main()
